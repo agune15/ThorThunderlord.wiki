@@ -3,13 +3,17 @@
 
 # **THOR THUNDERLORD AND THE FROZEN THIEFS** 
 
-
-
 Sumérgete en la piel de Thor el cual le han robado su valioso martillo y amada armadura. Para recuperarlo, tendrá que ir a los páramos de Jotunheim y luchar contra los gigantes de hielo para recuperar sus pertenencias. 
+
+_Immerse yourself into Thor's skin! His valuable hammer and beloved armor have been stolen. To recover it, you will have to go to the moors of Jotunheim and fight against the ice giants to recover their belongings._
+
+
 
 ## Características
 
 Bienvenidos a un juego 3D sobre la mitologia nórdica, estilo Hack and Slash y un arte "handpainted" que se fija mucho con el detalle. 
+
+_Welcome to a 3D game about nordic mithology, with a Hack and Slash style and a "handpainted" art that focus on details._ 
 
 
 
