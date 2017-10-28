@@ -9,7 +9,7 @@ _Immerse yourself into Thor's skin! His valuable hammer and beloved armor have b
 
 
 
-## Características
+## Características _Characteristics_
 
 Bienvenidos a un juego 3D sobre la mitologia nórdica, estilo Hack and Slash y un arte "handpainted" que se fija mucho con el detalle. 
 
