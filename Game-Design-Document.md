@@ -60,9 +60,11 @@ ___
 
 * __Categoría / _Category_:__ 
 
-    + Diablo > Contiene jugabilidad y experiencia de combate parecida a el maravilloso juego de Blizzard. 
- Battle Chasers > Intenta conseguir la misma inmersión con su arte 3D hand painted.  
- Uncharted > La historia no tiene nada es muy lineal, al igual que los uncharteds, tienes que ir de un punto A a un punto B terminando así la misión y avanzando en la história. 
+    + Diablo > Contiene jugabilidad y experiencia de combate parecida a el maravilloso juego de Blizzard. / _The gameplay experience will be like the beautifull game of BLizzard._ 
+
+    + Battle Chasers > Intenta conseguir la misma inmersión con su arte 3D hand painted. / _It tries to achieve the same immersion and beauty as Battle Chasers with his 3D hand painted._ 
+
+    + Uncharted > La historia es muy lineal, al igual que los uncharteds, tienes que ir de un punto A a un punto B terminando así la misión y avanzando en la historia.  / _The story is lineal, same as the uncharteds games, the player has to go from a point A to a point B ending the mision and going forward with the story._
 
 Licencia: La história del juego es totalmente original, eso sí, con personajes y ambiente  recogidos de las mitologías nórdicas.
 
