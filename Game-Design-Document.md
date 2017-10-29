@@ -2,7 +2,7 @@ ___
 
 # Index 
 
-[1. Concepto _Concept_ / Introducción _Introduction_](#1.Concepto_Concept_/Introducción_Introduction_)
+1. [Concepto _Concept_ / Introducción _Introduction_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#1-concepto-concept--introducci%C3%B3n-introduction)
   
 2. Visión general juego / _General vision of the game_ 
 
