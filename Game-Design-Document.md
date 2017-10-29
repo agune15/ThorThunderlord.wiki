@@ -74,39 +74,58 @@ ___
 
     + Para ganar  y poder avanzar Thor tendrá que hacer uso de habilidades, el cual irá desbloqueando en el proceso del juego. / _For win and be able to go through, Thor will have to use his abilities, wich some of then will unlock during the process of the game._
 
-* __Mover/ Mobility:__
+* __Mover / Mobility:__
 
-    + El jugador podrá desplazarse por el entorno pulsando con el cursor sobre la posición deseada.
+    + El jugador podrá desplazarse por el entorno pulsando con el cursor sobre la posición deseada. / _The player will be able to go around the environment "clicking" witht he mouse to the wanted position._
 
-    + Ataque básico: Con el arma en la mano derecha asesta un golpe en diagonal
+    + Ataque básico: Con el arma en la mano derecha asesta un golpe en diagonal. / _Basic attack: With the weapon at the right hand he does a hit in diagonal._
 
-    + Habilidad 1: Con el arma en la mano derecha golpea en horizontal dañando a todos los enemigos que se encuentren en el área descrita por el arma.
+    + Habilidad 1: Con el arma en la mano derecha golpea en horizontal dañando a todos los enemigos que se encuentren en el área descrita por el arma. / _Hability 1: With the weapon at the right hand hits in a horizontal way damaging all enemies in that weapon path's area._ 
 
-    + Habilidad 2: Thor se impulsa con el arma desplazándose unos metros hacia adelante a una elevada velocidad dañando ligeramente a todos los enemigos que se encuentren en su trayectoria descrita. La habilidad también será útil para esquivar enemigos o derribar obstáculos. 
+    + Habilidad 2: Thor se impulsa con el arma desplazándose unos metros hacia adelante a una elevada velocidad dañando ligeramente a todos los enemigos que se encuentren en su trayectoria descrita. La habilidad también será útil para esquivar enemigos o derribar obstáculos. / _Hability 2: Thor is propelled with his weapon moving a few meters forward at a high speed slightly damaging all the enemies that are in its described trajectory. The ability will also be useful for dodging enemies or knocking down obstacles._
 
-    + Habilidad 3: Golpea con el arma en el suelo al agacharse, el golpe crea un área en el suelo que afecta a todos los enemigos que se encuentran en el radio de esta. 
+    + Habilidad 3: Golpea con el arma en el suelo al agacharse, el golpe crea un área en el suelo que afecta a todos los enemigos que se encuentran en el radio de esta. / _Hability 3: Thor hits the ground with his weapon, that hit creates an area around the impact that affects and hurts to all enemies that are inside._ 
  
-    + Habilidad 4: Thor levanta el arma por encima de su cabeza con la mano derecha y tras esto invoca una tormenta de rayos verticales desde el cielo que golpean eu una gran área a los enemigos que se encuentren dentro de esta.   
+    + Habilidad 4: Thor levanta el martillo por encima de su cabeza con la mano derecha y tras esto invoca una tormenta de rayos verticales desde el cielo que golpean eu una gran área a los enemigos que se encuentren dentro de esta. / _Hability 4: Thor raises the hammer over his head with his right arm and after this invokes a storm of vertical thunders from the sky that hit a large area to the enemies that are inside this one._   
 
 
-Tecnología: 
-MÍNIMO:
-SO: Windows 7 / 8 / 10 64 bit
-Procesador: 2.0 GHz CPU
-Memoria: 4 GB de RAM
-Gráficos: Intel HD 4000 or equivalent with 1 GB VRAM
-DirectX: Versión 11
-Almacenamiento: 5 GB de espacio disponible
-Tarjeta de sonido: DirectX compatible
-RECOMENDADO:
-SO: Windows 7 / 8 / 10 64 bit
-Procesador: Intel i5 2.5 GHZ
-Memoria: 8 GB de RAM
-Gráficos: NVIDIA GeForce GTX 950 or equivalent
-DirectX: Versión 11
-Almacenamiento: 3 GB de espacio disponible
-Público: 
-Este juego va dedicado a jugadores mayores de doce años el cual les guste la mitología y la fantasía, a la par con un buen grado de acción, una historia envolvente, un recorrido lineal que no les haga pensar demasiado con un alto nivel artístico. 
+* __Tecnología / _Tecnology:___ 
+
+    **-Mínimo / _Minimum_:**
+
+    -SO: Windows 7 / 8 / 10 64 bit
+
+    -Procesador / _Processor_: 2.0 GHz CPU
+
+    -Memoria / _Memory_: 4 GB de RAM
+
+    -Gráficos / _Graphics_: Intel HD 4000 or equivalent with 1 GB VRAM
+
+    -DirectX: Versión 11
+
+    -Almacenamiento / _Storage_: 5 GB de espacio disponible
+
+    -Tarjeta de sonido / _Sound_: DirectX compatible
+
+    **- Recomendado / _Recomended_:**
+
+    - SO: Windows 7 / 8 / 10 64 bit
+
+     -Procesador / _Processor_: Intel i5 2.5 GHZ
+
+     -Memoria / _Memory_: 8 GB de RAM
+
+     -Gráficos / _Graphics_: NVIDIA GeForce GTX 950 or equivalent
+
+     -DirectX: Versión 11
+
+     -Almacenamiento / _Storage_: 3 GB de espacio disponible
+
+     -Tarjeta de sonido / _Sound_: DirectX compatible
+
+Público / _Public_: 
+
+Este juego va dedicado a jugadores mayores de doce años el cual les guste la mitología y la fantasía, a la par con un buen grado de acción, una historia envolvente, un recorrido lineal que no les haga pensar demasiado con un alto nivel artístico. / _This game is dedicated to players over 12 years old who like mythology and fantasy, along with a good degree of action, an engaging story, a linear journey that does not make them think too much with a high artistic level._
 
 
 
