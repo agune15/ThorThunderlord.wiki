@@ -60,22 +60,33 @@ ___
 
 * __Categoría / _Category_:__ 
 
-    + Diablo > Contiene jugabilidad y experiencia de combate parecida a el maravilloso juego de Blizzard. / _The gameplay experience will be like the beautifull game of BLizzard._ 
+    + Diablo > Contiene jugabilidad y experiencia de combate parecida a el maravilloso juego de Blizzard. / _The gameplay experience will be like Diablo, the incredible game of Blizzard._ 
 
     + Battle Chasers > Intenta conseguir la misma inmersión con su arte 3D hand painted. / _It tries to achieve the same immersion and beauty as Battle Chasers with his 3D hand painted._ 
 
     + Uncharted > La historia es muy lineal, al igual que los uncharteds, tienes que ir de un punto A a un punto B terminando así la misión y avanzando en la historia.  / _The story is lineal, same as the uncharteds games, the player has to go from a point A to a point B ending the mision and going forward with the story._
 
-Licencia: La história del juego es totalmente original, eso sí, con personajes y ambiente  recogidos de las mitologías nórdicas.
+* __Licencia / _Licence_:___
 
-Mecánica general: Para ganar  y poder avanzar Thor tendrá que hacer uso de habilidades, el cual irá desbloqueando en el proceso del juego.  
+    + La história del juego es totalmente original, eso sí, con personajes y ambiente  recogidos de las mitologías nórdicas. / _The story of the game is completly original, but, the characters and the environment are token from the nordic mithology._
 
-Mover: El jugador podrá desplazarse por el entorno pulsando con el cursor sobre la posición deseada.
-Ataque básico: Con el arma en la mano derecha asesta un golpe en diagonal
-Habilidad 1: Con el arma en la mano derecha golpea en horizontal dañando a todos los enemigos que se encuentren en el área descrita por el arma.
-Habilidad 2: Thor se impulsa con el arma desplazándose unos metros hacia adelante a una elevada velocidad dañando ligeramente a todos los enemigos que se encuentren en su trayectoria descrita. La habilidad también será útil para esquivar enemigos o derribar obstáculos. 
-Habilidad 3: Golpea con el arma en el suelo al agacharse, el golpe crea un área en el suelo que afecta a todos los enemigos que se encuentran en el radio de esta.  
-Habilidad 4: Thor levanta el arma por encima de su cabeza con la mano derecha y tras esto invoca una tormenta de rayos verticales desde el cielo que golpean eu una gran área a los enemigos que se encuentren dentro de esta.   
+* __Mecánica general / _General Mechanics_:__
+
+    + Para ganar  y poder avanzar Thor tendrá que hacer uso de habilidades, el cual irá desbloqueando en el proceso del juego. / _For win and be able to go through, Thor will have to use his abilities, wich some of then will unlock during the process of the game._
+
+* __Mover/ Mobility:__
+
+    + El jugador podrá desplazarse por el entorno pulsando con el cursor sobre la posición deseada.
+
+    + Ataque básico: Con el arma en la mano derecha asesta un golpe en diagonal
+
+    + Habilidad 1: Con el arma en la mano derecha golpea en horizontal dañando a todos los enemigos que se encuentren en el área descrita por el arma.
+
+    + Habilidad 2: Thor se impulsa con el arma desplazándose unos metros hacia adelante a una elevada velocidad dañando ligeramente a todos los enemigos que se encuentren en su trayectoria descrita. La habilidad también será útil para esquivar enemigos o derribar obstáculos. 
+
+    + Habilidad 3: Golpea con el arma en el suelo al agacharse, el golpe crea un área en el suelo que afecta a todos los enemigos que se encuentran en el radio de esta. 
+ 
+    + Habilidad 4: Thor levanta el arma por encima de su cabeza con la mano derecha y tras esto invoca una tormenta de rayos verticales desde el cielo que golpean eu una gran área a los enemigos que se encuentren dentro de esta.   
 
 
 Tecnología: 
