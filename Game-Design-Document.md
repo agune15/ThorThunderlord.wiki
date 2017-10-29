@@ -93,39 +93,39 @@ ___
 
     **-Mínimo / _Minimum_:**
 
-    -SO: Windows 7 / 8 / 10 64 bit
+    - SO: Windows 7 / 8 / 10 64 bit
 
-    -Procesador / _Processor_: 2.0 GHz CPU
+    - Procesador / _Processor_: 2.0 GHz CPU
 
-    -Memoria / _Memory_: 4 GB de RAM
+    - Memoria / _Memory_: 4 GB de RAM
 
-    -Gráficos / _Graphics_: Intel HD 4000 or equivalent with 1 GB VRAM
+    - Gráficos / _Graphics_: Intel HD 4000 or equivalent with 1 GB VRAM
 
-    -DirectX: Versión 11
+    - DirectX: Versión 11
 
-    -Almacenamiento / _Storage_: 5 GB de espacio disponible
+    - Almacenamiento / _Storage_: 5 GB de espacio disponible
 
-    -Tarjeta de sonido / _Sound_: DirectX compatible
+    - Tarjeta de sonido / _Sound_: DirectX compatible
 
     **- Recomendado / _Recomended_:**
 
     - SO: Windows 7 / 8 / 10 64 bit
 
-     -Procesador / _Processor_: Intel i5 2.5 GHZ
+    - Procesador / _Processor_: Intel i5 2.5 GHZ
 
-     -Memoria / _Memory_: 8 GB de RAM
+    - Memoria / _Memory_: 8 GB de RAM
 
-     -Gráficos / _Graphics_: NVIDIA GeForce GTX 950 or equivalent
+    - Gráficos / _Graphics_: NVIDIA GeForce GTX 950 or equivalent
 
-     -DirectX: Versión 11
+    - DirectX: Versión 11
 
-     -Almacenamiento / _Storage_: 3 GB de espacio disponible
+    - Almacenamiento / _Storage_: 3 GB de espacio disponible
 
-     -Tarjeta de sonido / _Sound_: DirectX compatible
+    - Tarjeta de sonido / _Sound_: DirectX compatible
 
-Público / _Public_: 
+* __Público / _Public___:* 
 
-Este juego va dedicado a jugadores mayores de doce años el cual les guste la mitología y la fantasía, a la par con un buen grado de acción, una historia envolvente, un recorrido lineal que no les haga pensar demasiado con un alto nivel artístico. / _This game is dedicated to players over 12 years old who like mythology and fantasy, along with a good degree of action, an engaging story, a linear journey that does not make them think too much with a high artistic level._
+    + Este juego va dedicado a jugadores mayores de doce años el cual les guste la mitología y la fantasía, a la par con un buen grado de acción, una historia envolvente, un recorrido lineal que no les haga pensar demasiado con un alto nivel artístico. / _This game is dedicated to players over 12 years old who like mythology and fantasy, along with a good degree of action, an engaging story, a linear journey that does not make them think too much with a high artistic level._
 
 
 
