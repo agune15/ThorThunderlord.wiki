@@ -66,7 +66,7 @@ ___
 
     + Uncharted > La historia es muy lineal, al igual que los uncharteds, tienes que ir de un punto A a un punto B terminando así la misión y avanzando en la historia.  / _The story is lineal, same as the uncharteds games, the player has to go from a point A to a point B ending the mision and going forward with the story._
 
-* __Licencia / _Licence_:___
+* __Licencia / _Licence_:__
 
     + La história del juego es totalmente original, eso sí, con personajes y ambiente  recogidos de las mitologías nórdicas. / _The story of the game is completly original, but, the characters and the environment are token from the nordic mithology._
 
