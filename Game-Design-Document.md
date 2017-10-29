@@ -2,9 +2,8 @@ ___
 
 # Index 
 
-1. Concepto _Concept_ / Introducción _Introduction_
-   [Con titulo](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#header1)
-
+[1. Concepto _Concept_ / Introducción _Introduction_](#1.Concepto_Concept_/Introducción_Introduction_)
+  
 2. Visión general juego / _General vision of the game_ 
 
 3. Mecánicas del juego / _Game mechanics_
