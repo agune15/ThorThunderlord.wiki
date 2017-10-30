@@ -14,7 +14,7 @@ ___
 
 6. [Niveles / _Levels_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#6-niveles-levels)
 
-7. [Personajes y enemigos / _Characters and enemies_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document/_edit#7-personajes-y-enemigos--characters-and-enemies) 
+7. [Personajes y enemigos / _Characters and enemies_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#7-personajes-y-enemigos--characters-and-enemies) 
 
 8. Items / _Items_ 
 
