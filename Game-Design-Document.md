@@ -240,6 +240,41 @@ ___
 
 [Índex / _Index_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#%C3%8Dndex--index)
 
+# 6. Niveles/ _Levels_
+
+**El juego estará dividido en tres niveles / _The game will be divided in 3 levels._** 
+
+**- Inicio / _Start_ -**
+
+**- ANIMACIÓN / _ANIMATION_ -**
+
++  -Nivel 1 / _Level 1_:  
+
+    + Es el nivel del principio, dónde nos encargaremos de hacer como un tutorial a medida que el jugador avanza.
+ Se trata de ir de un punto A (inicio) a un punto B (boss final).  Para que entienda los diferentes controles, y la jugabilidad. / _It's the level of the beggining, where we make sure to do a tutorial during the process that makes the player to advance. It's just go from a point A (start) to a point B (final boss). Just to make sure that the player understands all the controls and gameplay._
+Habrá tres clases de enemigos, un enemigo básico, una tipo de trampa y el boss. Finalmente una serie de obstáculos para proyectar más ése tutorial.
+La decoración del nivel va a ser un bosque helado. 
+(música?)
+
+-ANIMACION - 
+Nivel 2 (nombre?):
+Empezaremos a poner en práctica lo aprendido por el jugador, habrá más enemigos, más trampas, es decir, más dificultad. 
+ Se trata de ir de un punto A (inicio) a un punto B (boss final).  
+Habrá cinco clases de enemigos, el enemigo básico, otro enemigo básico más poderoso, dos trampas diferentes y el boss. 
+La decoración va a ser la parte superior de una montaña, muy poca vegetación, rocas y mucha nieve.  (Thor va subiendo). 
+(música?)
+
+-ANIMACION - 
+Nivel 3 (nombre?): 
+En este nivel se va a poner al jugador al límite con mucha dificultad.
+Se trata de ir de un punto A (inicio) a un punto B (boss final). 
+Habrá cinco clases de enemigos, el enemigo básico, otro enemigo básico más poderoso, dos trampas diferentes y el boss. 
+La decoración va a ser como un templo de hielo en la cima de la montaña. 
+(música?)
+-ANIMACION -
+-final -
+
+
 
 
 
