@@ -426,7 +426,7 @@ ___
 
 ___
 
-# 9. Guión / _Script_
+# 9. Guión / _Story Script_
 
 (Trabajando en ello. / _Working on it._)
 
@@ -498,25 +498,25 @@ ___
 
 # 10. Logros / _Achievments_
 
-+ (En desarrollo)
++ (Trabajando en ello. / _Working on it._)
 
 ___
 
 # 11. Secretos, cheats / _Secrets, cheats_
 
-+ (En desarrollo)
++ (Trabajando en ello. / _Working on it._)
 
 ___
 
 # 12. Música y sonidos / _Music and sounds_ 
 
-+ (En desarrollo)
++ (Trabajando en ello. / _Working on it._)
 
 ___
 
 # 13. Referencias / _References_ 
 
-+ (En desarrollo)
++ (Trabajando en ello. / _Working on it._)
 
 ___
 
