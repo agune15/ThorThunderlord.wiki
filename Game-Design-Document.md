@@ -4,13 +4,13 @@ ___
 
 1. [Concepto _Concept_ / Introducción _Introduction_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#1-concepto-concept--introducci%C3%B3n-introduction)
   
-2. [Visión general juego / _General vision of the game_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document/_edit#2-visi%C3%B3n-general-del-juego--general-vision-of-the-game)
+2. [Visión general juego / _General vision of the game_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#2-visi%C3%B3n-general-del-juego--general-vision-of-the-game)
 
-3. [Mecánicas del juego / _Game mechanics_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document/_edit#3-mec%C3%A1nicas-del-juego--game-mechanics)
+3. [Mecánicas del juego / _Game mechanics_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#3-mec%C3%A1nicas-del-juego--game-mechanics)
 
-4. [Estados del juego / _Game workflow summary_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document/_edit#4-estados-del-juego--game-stats)
+4. [Estados del juego / _Game workflow summary_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#4-estados-del-juego--game-stats)
 
-5. [Interfaces / _Interfaces_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document/_edit#5-interfaces-interfaces)
+5. [Interfaces / _Interfaces_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#5-interfaces-interfaces)
 
 6. Niveles / _Levels_ 
 
