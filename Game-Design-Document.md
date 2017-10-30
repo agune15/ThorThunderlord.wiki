@@ -12,7 +12,7 @@ ___
 
 5. [Interfaces / _Interfaces_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#5-interfaces-interfaces)
 
-6. Niveles / _Levels_ 
+6. [Niveles / _Levels_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#6-niveles-levels)
 
 7. Personajes y enemigos / _Characters and enemies_ 
 
