@@ -424,7 +424,84 @@ ___
 
 [Índex / _Index_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#%C3%8Dndex--index)
 
+___
+
+# 9. Guión / _Script_
+
+(Trabajando en ello. / _Working on it._)
+
+(PEQUEÑO BOCETO DEL GUIÓN, AÚN PARA MEJORAR MUCHO). 
+
+Tiempos en el que Asgard está fuera de peligro y reina sobre el resto de mundos,
+todo esto estaba apunto de cambiar.
+
+“En el transcurso de una fiesta típica en Asgard Tierra de Dioses”
+
+Hermond (mensajero de los dioses )irrumpe rápidamente.
+
++ Padre de todos - Refiriéndose a Odin - Han asaltado la arsenal de  Asgard y se han llevado las armas de los Dioses!-  
+
+Thor con furia se dirige rápidamente hacia la arsenal.
+
++ Se han llevado Mjolnir, y mi maldita armadura! 
+
+Iluminado por un haz de luz ve un arcón de madera vieja y se dirige a abrirlo. Al abrirlo su padre, Odín, le dice.
+
++ El hacha elemental, úsala con cabeza hijo mío. [en un plano desde detrás del arcón]
+
+Thor cierra el arcón y se dirige hacia el puente del arcoiris.
+
++ Heimdal! a Jotunheim!
+
+Heimdal clava su espada en el puente y un rayo de arcoiris absorbe a Thor.
+
+**EMPIEZA EL JUEGO**
+
+PRIMER BOSS -----> LOBO FENRIR 
+
+Aparece el lobo Fenrir.
+
++ Thor - ¿Fenrir como escapaste de tu prisión!? Tir…
+
++ Fenrir - ¿Tir? No creas que las sogas se atan bien con una sola mano (Carcajada de garganta)
+
++ Thor - Pues haré lo que Tir debió haber hecho.
+
++ Fenrir - (gruñido)
+
+SEGUNDO BOSS-----> Bergelmir 
+
++ Thor - Berjelmir! Devuelve a mi pueblo lo que le pertenece! 
+
++ Berjelmir - No estás en posición de dar órdenes Thor, mi padre está apunto de regresar
+                 y sin vuestras armas no podréis hacer nada.
+
++ Thor - Pero mi martillo, Como lo has...?
+
++ “A Berjelmir se le iluminan los ojos (color rojo saturado) y grita” - Magia! “Tira el martillo y lo encierra en un campo oscuro”
+
++ Thor - Malditos gigantes! 
+
+TERCER BOSS-----> Ymir 
+
++ Ymir- Maldito Thor, sabia que llegarías… Ahora si, este es el fin! Tu mundo sucumbirá! 
  
++ Thor - Te derrotamos una vez, no tengo problema de hacerlo otra! 
+
+**FINAL**
+
+Thor regresa a Asgard con todas las armas y siguen festejando en los salones de Asgard. 
+
+___
+
+# 10. Logros / _Achievments_
+
+# 11. Secretos, cheats / _Secrets, cheats_
+
+# 12. Música y sonidos / _Music and sounds_ 
+
+# 13. Referencias / _References_ 
+
 
 
 
