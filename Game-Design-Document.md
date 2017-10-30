@@ -4,13 +4,13 @@ ___
 
 1. [Concepto _Concept_ / Introducción _Introduction_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#1-concepto-concept--introducci%C3%B3n-introduction)
   
-2. Visión general juego / _General vision of the game_ 
+2. [Visión general juego / _General vision of the game_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document/_edit#2-visi%C3%B3n-general-del-juego--general-vision-of-the-game)
 
-3. Mecánicas del juego / _Game mechanics_
+3. [Mecánicas del juego / _Game mechanics_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document/_edit#3-mec%C3%A1nicas-del-juego--game-mechanics)
 
-4. Estados del juego / _Game workflow summary_ 
+4. [Estados del juego / _Game workflow summary_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document/_edit#4-estados-del-juego--game-stats)
 
-5. Interfaces / _Interfaces_ 
+5. [Interfaces / _Interfaces_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document/_edit#5-interfaces-interfaces)
 
 6. Niveles / _Levels_ 
 
@@ -157,49 +157,49 @@ ___
 
     + Botón izquierdo ratón:  Activar habilidad. / _Left mouse button: Activate hability._
 
-+ Rueda: Zoom in, zoom out. / Scrolling mouse button: Zoom in, zoom out._
+    + Rueda: Zoom in, zoom out. / Scrolling mouse button: Zoom in, zoom out._
 
-+ Q: Habilidad 1 (sólo mostrar área) / _Q: Hability 1 (Only show area)._
+    + Q: Habilidad 1 (sólo mostrar área) / _Q: Hability 1 (Only show area)._
 
-+ W: Habilidad 2 (sólo mostrar área) / _W: Hability 2 (Only show area)._
+    + W: Habilidad 2 (sólo mostrar área) / _W: Hability 2 (Only show area)._
 
-+ E: Habilidad 3 (sólo mostrar área) / _E: Hability 3 (Only show area)._
+    + E: Habilidad 3 (sólo mostrar área) / _E: Hability 3 (Only show area)._
 
-+ R: Habilidad 4 (sólo mostrar área) / _R: Hability 4 (Only show area)._
+    + R: Habilidad 4 (sólo mostrar área) / _R: Hability 4 (Only show area)._
 
-+ SPACE: Saltar / _SPACE: Jump._
+    + SPACE: Saltar / _SPACE: Jump._
 
-+ F: Agacharse / _F: Put Thor on his knees._
+    + F: Agacharse / _F: Put Thor on his knees._
 
-+ Esc: Menú Pausa / _PAUSE._
+    + Esc: Menú Pausa / _PAUSE._
 
 + **Opción rápida / _Fastest option_**
 
-+ Botón derecho ratón: Moverse, seleccionar enemigo o obstáculo e ir hacia allí. / _Right mouse button: Move, select an enemy or obstacle and go at their position._
+    + Botón derecho ratón: Moverse, seleccionar enemigo o obstáculo e ir hacia allí. / _Right mouse button: Move, select an enemy or obstacle and go at their position._
 
-+ Botón izquierdo ratón:  Activar habilidad. / _Left mouse button: Activate hability._
+    + Botón izquierdo ratón:  Activar habilidad. / _Left mouse button: Activate hability._
 
-+ Rueda: Zoom in, zoom out. / Scrolling mouse button: Zoom in, zoom out._
+    + Rueda: Zoom in, zoom out. / Scrolling mouse button: Zoom in, zoom out._
 
-+ Q: Habilidad 1 (dirección del ratón) / _Q: Hability 1 (Mouse direction)._
+    + Q: Habilidad 1 (dirección del ratón) / _Q: Hability 1 (Mouse direction)._
 
-+ W: Habilidad 2 (dirección del ratón) / _W: Hability 2 (Mouse direction)._
+    + W: Habilidad 2 (dirección del ratón) / _W: Hability 2 (Mouse direction)._
 
-+ E: Habilidad 3 (dirección del ratón) / _E: Hability 3 (Mouse direction)._
+    + E: Habilidad 3 (dirección del ratón) / _E: Hability 3 (Mouse direction)._
 
-+ R: Habilidad 4 (dirección del ratón) / _R: Hability 4 (Mouse direction)._
+    + R: Habilidad 4 (dirección del ratón) / _R: Hability 4 (Mouse direction)._
 
-+ SPACE: Saltar / _SPACE: Jump._
+    + SPACE: Saltar / _SPACE: Jump._
 
-+ F: Agacharse / _F: Put Thor on his knees._
+    + F: Agacharse / _F: Put Thor on his knees._
 
-+ Esc: Menú Pausa / _PAUSE._
+    + Esc: Menú Pausa / _PAUSE._
 
 **__Puntuación / _Punctuation:___**
 
 + La puntuación será que si el jugador consigue pasar la dungeon, avanzará a la siguiente, y así podrá ver la continuación de la história. / _The punctuation will be that if the player ends a dungeon, will go to the next one, but before he/she will be able to see more about the story._
 
-**__Guardar/Cargar:___**
+**__Guardar/_Cargar:___**
 
 + El jugador podrá salir a cualquier punto de la dungeon, pero eso sí, si sale, tendrá que volver a empezar desde el principio de esa misma. / _The player will be able to log out at any point of the dungeon, but, if he/she logs out, he/she will have to start again that dungeon._
 
@@ -218,17 +218,17 @@ ___
 
 # 5. Interfaces/ _Interfaces_
 
-__Presentación Unity / Unity presentation:___
++ Presentación Unity / Unity presentation
 
-__Presentación Cosby Games Logo / _Crosby Games logo presentation:___
++ Presentación Cosby Games Logo / _Crosby Games logo presentation:_
 
-__Presentación título juego / _Game title presentation:___
++ Presentación título juego / _Game title presentation:_
 
-__Menú principal / _Principal menu:___
++ Menú principal / _Principal menu:_
 
-__Gameplay / _Gameplay:___
++ Gameplay / _Gameplay:_
 
-__Pausa / _Pause:___
++ Pausa / _Pause:_
 
 
 
