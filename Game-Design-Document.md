@@ -240,6 +240,8 @@ ___
 
 [Índex / _Index_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#%C3%8Dndex--index)
 
+___
+
 # 6. Niveles/ _Levels_
 
 **El juego estará dividido en tres niveles / _The game will be divided in 3 levels._** 
@@ -251,28 +253,34 @@ ___
 +  -Nivel 1 / _Level 1_:  
 
     + Es el nivel del principio, dónde nos encargaremos de hacer como un tutorial a medida que el jugador avanza.
- Se trata de ir de un punto A (inicio) a un punto B (boss final).  Para que entienda los diferentes controles, y la jugabilidad. / _It's the level of the beggining, where we make sure to do a tutorial during the process that makes the player to advance. It's just go from a point A (start) to a point B (final boss). Just to make sure that the player understands all the controls and gameplay._
-Habrá tres clases de enemigos, un enemigo básico, una tipo de trampa y el boss. Finalmente una serie de obstáculos para proyectar más ése tutorial.
-La decoración del nivel va a ser un bosque helado. 
-(música?)
+Se trata de ir de un punto A (inicio) a un punto B (boss final).  Para que entienda los diferentes controles, y la jugabilidad. / _It is the level of the beginning, where we will take care of doing a tutorial as the player advances.
+It is about going from a point A (beginning) to a point B (final boss). Doing that, the player will understand the different controls, and gameplay._
 
--ANIMACION - 
-Nivel 2 (nombre?):
-Empezaremos a poner en práctica lo aprendido por el jugador, habrá más enemigos, más trampas, es decir, más dificultad. 
- Se trata de ir de un punto A (inicio) a un punto B (boss final).  
-Habrá cinco clases de enemigos, el enemigo básico, otro enemigo básico más poderoso, dos trampas diferentes y el boss. 
-La decoración va a ser la parte superior de una montaña, muy poca vegetación, rocas y mucha nieve.  (Thor va subiendo). 
-(música?)
+    + Habrá tres clases de enemigos, un enemigo básico, una tipo de trampa y el boss. Finalmente una serie de obstáculos para proyectar más ése tutorial. / _There will be three kinds of enemies, a basic enemy, a type of trap and the boss. Finally a series of obstacles to project more that tutorial._
 
--ANIMACION - 
-Nivel 3 (nombre?): 
-En este nivel se va a poner al jugador al límite con mucha dificultad.
-Se trata de ir de un punto A (inicio) a un punto B (boss final). 
+    + La decoración del nivel va a ser un bosque helado. / _The decoration of the level is going to be a frozen forest._ 
+
+**-ANIMACION / _ANIMATION_-**
+
++ -Nivel 2 / _Level 2_:
+
+    + Empezaremos a poner en práctica lo aprendido por el jugador, habrá más enemigos, más trampas, es decir, más dificultad. Se trata de ir de un punto A (inicio) a un punto B (boss final). / _We will start putting into practice what has been learned by the player, there will be more enemies, more traps, in conclusion, more difficult. It is about going from a point A (beginning) to a point B (final boss)._
+
+    + Habrá cinco clases de enemigos, el enemigo básico, otro enemigo básico más poderoso, dos trampas diferentes y el boss. La decoración va a ser la parte superior de una montaña, muy poca vegetación, rocas y mucha nieve. / _There will be five classes of enemies, the basic enemy, another more powerful basic enemy, two different traps and finally the boss. The decoration is going to be like the top of a mountain, not a lot of vegetation, rocks and lots of snow._
+
+**-ANIMACION / _ANIMATION_-**
+
++ -Nivel 3 / _Level 3_: 
+
+En este nivel se va a poner al jugador al límite con mucha dificultad. Se trata de ir de un punto A (inicio) a un punto B (boss final). / _This is the most difficult level of the three, we will put the player to the limit. It is about going from a point A (beginning) to a point B (final boss)._
+
 Habrá cinco clases de enemigos, el enemigo básico, otro enemigo básico más poderoso, dos trampas diferentes y el boss. 
-La decoración va a ser como un templo de hielo en la cima de la montaña. 
-(música?)
--ANIMACION -
--final -
+La decoración va a ser como un templo de hielo en la cima de la montaña. / _There will be five classes of enemies, the basic enemy, another more powerful basic enemy, two different traps and the boss.
+The decoration will be like an ice temple on the top of the mountain._ 
+
+**-ANIMACION / _ANIMATION_-**
+
+**- Final / _End_ -**
 
 
 
