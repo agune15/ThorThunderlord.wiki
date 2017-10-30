@@ -260,7 +260,7 @@ It is about going from a point A (beginning) to a point B (final boss). Doing th
 
     + La decoración del nivel va a ser un bosque helado. / _The decoration of the level is going to be a frozen forest._ 
 
-**-ANIMACION / _ANIMATION_-**
+**-ANIMACIÓN / _ANIMATION_-**
 
 + -Nivel 2 / _Level 2_:
 
@@ -268,7 +268,7 @@ It is about going from a point A (beginning) to a point B (final boss). Doing th
 
     + Habrá cinco clases de enemigos, el enemigo básico, otro enemigo básico más poderoso, dos trampas diferentes y el boss. La decoración va a ser la parte superior de una montaña, muy poca vegetación, rocas y mucha nieve. / _There will be five classes of enemies, the basic enemy, another more powerful basic enemy, two different traps and finally the boss. The decoration is going to be like the top of a mountain, not a lot of vegetation, rocks and lots of snow._
 
-**-ANIMACION / _ANIMATION_-**
+**-ANIMACIÓN / _ANIMATION_-**
 
 + -Nivel 3 / _Level 3_: 
 
@@ -278,9 +278,109 @@ Habrá cinco clases de enemigos, el enemigo básico, otro enemigo básico más p
 La decoración va a ser como un templo de hielo en la cima de la montaña. / _There will be five classes of enemies, the basic enemy, another more powerful basic enemy, two different traps and the boss.
 The decoration will be like an ice temple on the top of the mountain._ 
 
-**-ANIMACION / _ANIMATION_-**
+**-ANIMACIÓN / _ANIMATION_-**
 
 **- Final / _End_ -**
+
+[Índex / _Index_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#%C3%8Dndex--index)
+
+___
+
+# 7. Personajes y enemigos / _Characters and enemies_
+
+## Personajes / _Characters_: 
+
++ **Primer personaje / _First character_**: 
+
+    + **Nombre / _Name_**: Thor
+
+    + **Descripción / _Description_**: Hombre corpulento, mide 1,90 metro, con melena y barba al estilo nórdico, le brillan los ojos por su poder elemental. / _Corpulent man, measures 1.90 meters, with a mane and beard like the Nordic style, his eyes shine for his elemental power._
+
+    + **Concepto / _Concept_**: Protagonista del juego, tiene un carácter fuerte y valiente, con sed de venganza por los ladrones de su armadura y martillo. / _Protagonist of the game, has a strong and brave character, searching revenge for the thieves of his armor and hammer._
+
+    + **Habilidades / _Habilities_**: 
+
+        + Ataque básico / _Basic attack_: Con el arma en la mano derecha asesta un golpe en diagonal. / _Basic attack: With the weapon at the right hand he does a hit in diagonal._
+
+        + Habilidad 1 / _First hability_: Con el arma en la mano derecha golpea en horizontal dañando a todos los enemigos que se encuentren en el área descrita por el arma. / _Hability 1: With the weapon at the right hand hits in a horizontal way damaging all enemies in that weapon path's area_.
+
+        + Habilidad 2 / _Second habiliy_: Thor se impulsa con el arma desplazándose unos metros hacia adelante a una elevada velocidad dañando ligeramente a todos los enemigos que se encuentren en su trayectoria descrita. La habilidad también será útil para esquivar enemigos o derribar obstáculos. / _Hability 2: Thor is propelled with his weapon moving a few meters forward at a high speed slightly damaging all the enemies that are in its described trajectory. The ability will also be useful for dodging enemies or knocking down obstacles_.
+
+        + Habilidad 3 / _Third hability_ : Golpea con el arma en el suelo al agacharse, el golpe crea un área en el suelo que afecta a todos los enemigos que se encuentran en el radio de esta (desbloqueable nivel 2). / _Hability 3: Thor hits the ground with his weapon, that hit creates an area around the impact that affects and hurts to all enemies that are inside (unlockable at level 2)_.
+ 
+        + Habilidad 4 / _Fourth hability_: Thor levanta el martillo por encima de su cabeza con la mano derecha y tras esto invoca una tormenta de rayos verticales desde el cielo que golpean eu una gran área a los enemigos que se encuentren dentro de esta (desbloqueable nivel 3). / _Hability 4: Thor raises the hammer over his head with his right arm and after this invokes a storm of vertical thunders from the sky that hit a large area to the enemies that are inside this one (unlockable at level 3)._   
+
+## Enemigos / _Enemies_: 
+
++ **Primer enemigo / _First enemy_**: 
+
+    + **Nombre / _Name_**: Calavera helada / _Frozen skeleton_.
+
+    + **Descripción / _Description_**: Calavera con partes del cuerpo de roca por su solidificación y partes del cuerpo con hielo. / _Skeleton with parts of his body as a rock, because the solidification, and parts of ice too_.
+
+    + **Concepto / _Concept_**: Enemigo más débil del juego, el primero que te encuentras./ _The weaker enemy of the game, the first you will find. 
+
+    + **Encuentro / _Meeting_**:  Este enemigo te lo vas a encontrar en el primer nivel, casi al empezar. / _You will find this enemy at the beggining, jsut start_.
+
+    + **Habilidades / _Habilities_**: 
+
+        + Ataque básico: Con el arma en la mano derecha asesta un golpe en diagonal. / _With the weapon at the right hand, he does a diagonal hit._
+
+        + Torbellino gélido / _Freezing whirlwind_: Va girar con sus dos espadas causando así más dps a nuestro personaje, muchos juntos puede ser peligroso. / _The enemy will rotate with its two swords thus causing more dps to our character, a lot of them together can be dangerous._
+ 
+        + Armas / _Weapons_: Dos espadas / _Two swords_.
+
++ **Segundo enemigo / _Second enemy_**: 
+
+Nombre: Golem helado.
+Descripción: Golem bastante grande que tiene una coraza de hielo en su espalda y un mazo gigante cómo brazo izquierdo.
+Concepto: Enemigo básico fuerte del juego.
+Encuentro:  Este enemigo te lo vas a encontrar en el primer nivel, casi al empezar. 
+Habilidades: 
+Ataque básico: Con el arma en la mano derecha asesta un golpe en diagonal
+Protección gélida: Se va a proteger de tus ataques básicos con una coraza, no puedes hacerle daño hasta utilizar la habilidad 3 contra ellos. 
+Aliento gélido:  Te tira un aliento que te relentiza. 
+Armas: Mazo. 
+
+
+Enemigo 3:
+Nombre: No tiene nombre 
+Raza: Jotun 
+Descripción: Trampa que va girando por una zona, si te toca, te hace bastante daño. 
+Concepto: Trampa que está hecha sobre un tronco, contiene tres partes que van girando, y esas partes contienen cuchillas, si te tocan, mueres. 
+Encuentro:  Este enemigo te lo vas a encontrar en el primer nivel.
+Habilidades: 
+Girar: Va girando, si te da, te hace daño. 
+
+Enemigo 4:
+Nombre: No tiene nombre
+Descripción: Trampa estática que te escupe bolas de hielo, si te dan, te hacen daño y te relentiza un breve periodo de tiempo. 
+Concepto: Trampa elemental que tiene 4 partes, cada parte tira una bola de hielo. Es como un cubo que va girando. 
+Encuentro:  Este enemigo te lo vas a encontrar en el segundo nivel.
+Habilidades: 
+Girar: Va girando, si te da con las bolas, te hace daño. 
+BOSS 1: 
+Nombre: Fenrir
+Descripción: Lobo gigante que se puede poner bípedo. 
+Concepto: Primer boss que te encuentras en el juego, si lo ganas te dará la armadura que te habían robado. 
+Encuentro:  Este enemigo te lo vas a encontrar en el primer nivel.
+Habilidades: 
+? 
+BOSS 2: 
+Nombre: Bergelmir
+Descripción: Gigante helado. 
+Concepto: Segundo boss que te encuentras en el juego, si lo ganas te dará el mazo. 
+Encuentro:  Este enemigo te lo vas a encontrar en el segundo nivel. 
+Habilidades: 
+? 
+BOSS 3: 
+Nombre: Ymir
+Descripción: Gigante helado aún más grande. 
+Concepto: Segundo boss que te encuentras en el juego, si lo ganas te dará el mazo. 
+Encuentro:  Este enemigo te lo vas a encontrar en el tercer nivel. 
+Habilidades: 
+? 
+
 
 
 
