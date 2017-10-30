@@ -328,20 +328,27 @@ ___
 
         + Torbellino gélido / _Freezing whirlwind_: Va girar con sus dos espadas causando así más dps a nuestro personaje, muchos juntos puede ser peligroso. / _The enemy will rotate with its two swords thus causing more dps to our character, a lot of them together can be dangerous._
  
-        + Armas / _Weapons_: Dos espadas / _Two swords_.
+    + **Armas / _Weapons_**: Dos espadas / _Two swords_.
 
 + **Segundo enemigo / _Second enemy_**: 
 
-Nombre: Golem helado.
-Descripción: Golem bastante grande que tiene una coraza de hielo en su espalda y un mazo gigante cómo brazo izquierdo.
-Concepto: Enemigo básico fuerte del juego.
-Encuentro:  Este enemigo te lo vas a encontrar en el primer nivel, casi al empezar. 
-Habilidades: 
-Ataque básico: Con el arma en la mano derecha asesta un golpe en diagonal
-Protección gélida: Se va a proteger de tus ataques básicos con una coraza, no puedes hacerle daño hasta utilizar la habilidad 3 contra ellos. 
-Aliento gélido:  Te tira un aliento que te relentiza. 
-Armas: Mazo. 
+    + **Nombre / _Name_**: Golem helado / _Frozen golem_.
 
+    + **Descripción / _Description_**: Golem bastante grande que tiene una coraza de hielo en su espalda y un mazo gigante cómo brazo izquierdo. / _Big golem that has an armour of ice at his back and a hugr frozen mallet as a left arm._
+
+    + **Concepto / _Concept_**: Enemigo básico fuerte del juego. / _The strongest basic enemy of the game._
+
+    + **Encuentro / _Meeting_**: Este enemigo te lo vas a encontrar en el segundo nivel, casi al empezar. / _You will find this enemy at the second level, at the beggining._
+ 
+    + **Habilidades / _Habilities_**:
+ 
+        + Ataque básico / Basic attack_: Con el arma en la mano derecha asesta un golpe en diagonal / _With the weapon hits in a diagonal way._
+
+        + Protección gélida / _Icy protection_: Se va a proteger de tus ataques básicos con una coraza, no puedes hacerle daño hasta utilizar la habilidad 3 contra ellos. / _They will be protected from the basic attacks, you will have to use the third hability for hurt them and put it out that protection._
+
+         + Aliento gélido / _Icy breath_:  Te tira un aliento que te relentiza. / _He throws a breath that slows Thor_. 
+
+    + **Armas / _Weapons_**: Mazo / _Mallet_. 
 
 Enemigo 3:
 Nombre: No tiene nombre 
