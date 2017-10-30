@@ -494,30 +494,35 @@ TERCER BOSS-----> Ymir
 
 Thor regresa a Asgard con todas las armas y siguen festejando en los salones de Asgard. 
 
+[Índex / _Index_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#%C3%8Dndex--index)
 ___
 
 # 10. Logros / _Achievments_
 
 + (Trabajando en ello. / _Working on it._)
 
+[Índex / _Index_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#%C3%8Dndex--index)
 ___
 
 # 11. Secretos, cheats / _Secrets, cheats_
 
 + (Trabajando en ello. / _Working on it._)
 
+[Índex / _Index_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#%C3%8Dndex--index)
 ___
 
 # 12. Música y sonidos / _Music and sounds_ 
 
 + (Trabajando en ello. / _Working on it._)
 
+[Índex / _Index_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#%C3%8Dndex--index)
 ___
 
 # 13. Referencias / _References_ 
 
 + (Trabajando en ello. / _Working on it._)
 
+[Índex / _Index_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#%C3%8Dndex--index)
 ___
 
 
