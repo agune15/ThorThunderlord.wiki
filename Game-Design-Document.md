@@ -16,7 +16,7 @@ ___
 
 7. [Personajes y enemigos / _Characters and enemies_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#7-personajes-y-enemigos--characters-and-enemies) 
 
-8. Items / _Items_ 
+8. [Items / _Items_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#8-items--items) 
 
 9. Guión / _Story script_ 
 
@@ -415,10 +415,10 @@ ___
 
 # 8. Items / _Items_
 
-+ Hacha elemental / _Elemental Axe_: Arma básica al principio del juego. / _Basic weapom at the start of the game._
++ Hacha elemental / _Elemental Axe_: Arma básica al principio del juego. / _Basic weapon at the start of the game._
 
 + Armadura / _Armour_:  Armadura que se consigue en el primer nivel y que le permite desbloquear una habilidad.
-/ Armour that you achieve at the first level, and let you unlock an hability._
+/ _Armour that you achieve at the first level, and let you unlock an hability._
 
 + Mjolnir: El mazo de Thor, lo consigue en el segundo nivel, le permite usar la habilidad definitiva. / _Thor's hammer, he achieve it at the second level, it lets Thor use his ultimate hability._
 
