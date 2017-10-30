@@ -318,9 +318,9 @@ ___
 
     + **Descripción / _Description_**: Calavera con partes del cuerpo de roca por su solidificación y partes del cuerpo con hielo. / _Skeleton with parts of his body as a rock, because the solidification, and parts of ice too_.
 
-    + **Concepto / _Concept_**: Enemigo más débil del juego, el primero que te encuentras./ _The weaker enemy of the game, the first you will find. 
+    + **Concepto / _Concept_**: Enemigo más débil del juego, el primero que te encuentras./ _The weaker enemy of the game, the first you will find._ 
 
-    + **Encuentro / _Meeting_**:  Este enemigo te lo vas a encontrar en el primer nivel, casi al empezar. / _You will find this enemy at the beggining, jsut start_.
+    + **Encuentro / _Meeting_**:  Este enemigo te lo vas a encontrar en el primer nivel, casi al empezar. / _You will find this enemy at the beggining, just start_.
 
     + **Habilidades / _Habilities_**: 
 
@@ -350,29 +350,37 @@ ___
 
     + **Armas / _Weapons_**: Mazo / _Mallet_. 
 
-Enemigo 3:
-Nombre: No tiene nombre 
-Raza: Jotun 
-Descripción: Trampa que va girando por una zona, si te toca, te hace bastante daño. 
-Concepto: Trampa que está hecha sobre un tronco, contiene tres partes que van girando, y esas partes contienen cuchillas, si te tocan, mueres. 
-Encuentro:  Este enemigo te lo vas a encontrar en el primer nivel.
-Habilidades: 
-Girar: Va girando, si te da, te hace daño. 
 
-Enemigo 4:
-Nombre: No tiene nombre
-Descripción: Trampa estática que te escupe bolas de hielo, si te dan, te hacen daño y te relentiza un breve periodo de tiempo. 
-Concepto: Trampa elemental que tiene 4 partes, cada parte tira una bola de hielo. Es como un cubo que va girando. 
-Encuentro:  Este enemigo te lo vas a encontrar en el segundo nivel.
-Habilidades: 
-Girar: Va girando, si te da con las bolas, te hace daño. 
-BOSS 1: 
-Nombre: Fenrir
-Descripción: Lobo gigante que se puede poner bípedo. 
-Concepto: Primer boss que te encuentras en el juego, si lo ganas te dará la armadura que te habían robado. 
-Encuentro:  Este enemigo te lo vas a encontrar en el primer nivel.
-Habilidades: 
-? 
++ **Primera trampa / First tramp __**: 
+
+    + **Descripción / _Description_**: Trampa que va girando por una zona, si te toca, te hace bastante daño. / _Trap that is rotating through an area, if it touches you, it hurts you a lot._
+
+    + **Concepto / _Concept_**: Trampa que está hecha sobre un tronco, contiene tres partes que van girando, y esas partes contienen cuchillas, si te tocan, mueres. / _Trap that is made on a trunk, contains three parts that are rotating, and those parts contain blades, if they touch you, you die._
+
+    + **Encuentro / _Meeting_**: Este enemigo te lo vas a encontrar en el primer nivel. / _You will find this enemy at the first level._
+
++ **Segunda trampa / Second tramp __**: 
+   
+    + **Descripción / _Description_**: Trampa estática que te escupe bolas de hielo, si te dan, te hacen daño y te relentiza un breve periodo de tiempo. / _Static trap that spits you ice balls, if they touch you, they hurt you and it slows you down for a short period of time._
+
+    + **Concepto / _Concept_**: Trampa elemental que tiene 4 partes, cada parte tira una bola de hielo. Es como un cubo que va girando. / _Elemental trap that has 4 parts, each part throws a ball of ice. It's like a cube that is spinning._
+
+    + **Encuentro / _Meeting_**:  Este enemigo te lo vas a encontrar en el segundo nivel. / _You will find this enemy at the first level_ 
+
++ **Primer boss / First boss __**: 
+
+    + **Nombre / _Name_**: Fenrir
+
+    + **Descripción / _Description_**: Lobo gigante que se puede poner bípedo. / _Giant wolf that can be biped._
+ 
+    + **Concepto / _Concept_**: Primer boss que te encuentras en el juego, si lo ganas te dará la armadura que te habían robado. / _First boss you will find at the game, if you win him, you will have your armour back._
+ 
+    + **Encuentro / _Meeting_**:  Este enemigo te lo vas a encontrar en el primer nivel. / _You will find this enemy at the end of the first level._
+
+    + **Habilidades / _Habilities_**: 
+
+        + (Imágen)
+  
 BOSS 2: 
 Nombre: Bergelmir
 Descripción: Gigante helado. 
