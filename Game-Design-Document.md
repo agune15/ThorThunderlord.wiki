@@ -18,15 +18,15 @@ ___
 
 8. [Items / _Items_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#8-items--items) 
 
-9. Guión / _Story script_ 
+9. [Guión / _Story script_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#9-gui%C3%B3n--story-script)
 
-10. Logros / _Achievments_
+10. [Logros / _Achievments_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#10-logros--achievments)
 
-11. Secretos, cheats / _Secrets, cheats_
+11. [Secretos, cheats / _Secrets, cheats_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#11-secretos-cheats--secrets-cheats)
 
-12. Música y sonidos / _Music and sounds_ 
+12. [Música y sonidos / _Music and sounds_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#12-m%C3%BAsica-y-sonidos--music-and-sounds)
 
-13. Referencias / _References_ 
+13. [Referencias / _References_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#13-referencias--references)
 
 ___
 
