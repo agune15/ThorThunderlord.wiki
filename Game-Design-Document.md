@@ -127,6 +127,10 @@ ___
 
     + Este juego va dedicado a jugadores mayores de doce años el cual les guste la mitología y la fantasía, a la par con un buen grado de acción, una historia envolvente, un recorrido lineal que no les haga pensar demasiado con un alto nivel artístico. / _This game is dedicated to players over 12 years old who like mythology and fantasy, along with a good degree of action, an engaging story, a linear journey that does not make them think too much with a high artistic level._
 
+[Índex / _Index_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#%C3%8Dndex--index)
+
+___
+
 # 2. Visión General del juego / _General vision of the game_
 
 + Tu objetivo es conseguir las partes robadas de tu set de combate el martillo Mjolnir  y la pechera de Thor que ha sido robada por los gigantes de hielo de Jotunheim, para esto harás uso del hacha elemental,  con la que te enfrentarás a tres distintos bosses en estas tierras heladas.  / _Your objective is to achieve the stolen parts of your combat set, the hammer called Mjolnir and your armour, that have been stolen by the icy giants of Jotunheim, fot that you will use your elemental axe, with it you will fight different  bosses at this frozen lands._
@@ -137,6 +141,7 @@ ___
 
 + Si quieres vivir una corta historia entretenida, y llena de acción, este es tu juego para probar! / _If you want to experience a short and fun story, with a lot of action, this is the game for you to test!_
 
+[Índex / _Index_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#%C3%8Dndex--index)
 ___
 
 # 3. Mecánicas del juego / _Game mechanics_
@@ -209,11 +214,14 @@ ___
 
 + El juego guardará automáticamente los procesos después de superar una stage y antes de empezar otra. / _The game will save automatically the steps after achieve a stage and before start another one._
 
+[Índex / _Index_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#%C3%8Dndex--index)
 ___
 
 # 4. Estados del juego / _Game stats_
 
 (Imágen)
+
+[Índex / _Index_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#%C3%8Dndex--index)
 ___
 
 # 5. Interfaces/ _Interfaces_
@@ -229,6 +237,8 @@ ___
 + Gameplay / _Gameplay:_
 
 + Pausa / _Pause:_
+
+[Índex / _Index_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#%C3%8Dndex--index)
 
 
 
