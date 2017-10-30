@@ -14,7 +14,7 @@ ___
 
 6. [Niveles / _Levels_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#6-niveles-levels)
 
-7. Personajes y enemigos / _Characters and enemies_ 
+7. [Personajes y enemigos / _Characters and enemies_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document/_edit#7-personajes-y-enemigos--characters-and-enemies) 
 
 8. Items / _Items_ 
 
@@ -342,7 +342,7 @@ ___
  
     + **Habilidades / _Habilities_**:
  
-        + Ataque básico / Basic attack_: Con el arma en la mano derecha asesta un golpe en diagonal / _With the weapon hits in a diagonal way._
+        + Ataque básico / _Basic attack_: Con el arma en la mano derecha asesta un golpe en diagonal / _With the weapon hits in a diagonal way._
 
         + Protección gélida / _Icy protection_: Se va a proteger de tus ataques básicos con una coraza, no puedes hacerle daño hasta utilizar la habilidad 3 contra ellos. / _They will be protected from the basic attacks, you will have to use the third hability for hurt them and put it out that protection._
 
@@ -351,7 +351,7 @@ ___
     + **Armas / _Weapons_**: Mazo / _Mallet_. 
 
 
-+ **Primera trampa / First tramp __**: 
++ **Primera trampa / _First tramp_**: 
 
     + **Descripción / _Description_**: Trampa que va girando por una zona, si te toca, te hace bastante daño. / _Trap that is rotating through an area, if it touches you, it hurts you a lot._
 
@@ -359,7 +359,7 @@ ___
 
     + **Encuentro / _Meeting_**: Este enemigo te lo vas a encontrar en el primer nivel. / _You will find this enemy at the first level._
 
-+ **Segunda trampa / Second tramp __**: 
++ **Segunda trampa / _Second tramp_**: 
    
     + **Descripción / _Description_**: Trampa estática que te escupe bolas de hielo, si te dan, te hacen daño y te relentiza un breve periodo de tiempo. / _Static trap that spits you ice balls, if they touch you, they hurt you and it slows you down for a short period of time._
 
@@ -367,7 +367,7 @@ ___
 
     + **Encuentro / _Meeting_**:  Este enemigo te lo vas a encontrar en el segundo nivel. / _You will find this enemy at the first level_ 
 
-+ **Primer boss / First boss __**: 
++ **Primer boss / _First boss_**: 
 
     + **Nombre / _Name_**: Fenrir
 
@@ -381,21 +381,37 @@ ___
 
         + (Imágen)
   
-BOSS 2: 
-Nombre: Bergelmir
-Descripción: Gigante helado. 
-Concepto: Segundo boss que te encuentras en el juego, si lo ganas te dará el mazo. 
-Encuentro:  Este enemigo te lo vas a encontrar en el segundo nivel. 
-Habilidades: 
-? 
-BOSS 3: 
-Nombre: Ymir
-Descripción: Gigante helado aún más grande. 
-Concepto: Segundo boss que te encuentras en el juego, si lo ganas te dará el mazo. 
-Encuentro:  Este enemigo te lo vas a encontrar en el tercer nivel. 
-Habilidades: 
-? 
++ **Segundo boss / _Second boss_**: 
 
+    + **Nombre / _Name_**: Bergelmir
+
+    + **Descripción / _Description_**: Gigante helado. / _Frozen giant. 
+
+    + **Concepto / _Concept_**: Segundo boss que te encuentras en el juego, si lo ganas te dará el mazo. / _Second boss at the game, if you win him, you get the hammer back_.
+ 
+    + **Encuentro / _Meeting_**:  Este enemigo te lo vas a encontrar en el segundo nivel. / _You will find this enemy at the second level._ 
+
+    + **Habilidades / _Habilities_**: 
+ 
+        + (Imágen)
+    
++ **Tercer boss / _Third boss_**: 
+
+    + **Nombre / _Name_**: Ymir
+
+    + **Descripción / _Description_**: Gigante helado aún más grande. / _The biggest frozen giant._ 
+
+    + **Concepto / _Concept_**: Boss final. / _Final boss._
+
+    + **Encuentro / _Meeting_**:  Este enemigo te lo vas a encontrar en el tercer nivel. / _You will find this enemy at the third level._
+ 
+    + **Habilidades / _Habilities_**: 
+ 
+        + (Imágen)
+
+[Índex / _Index_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document#%C3%8Dndex--index)
+
+___
 
 
 
