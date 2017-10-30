@@ -432,6 +432,8 @@ ___
 
 (PEQUEÑO BOCETO DEL GUIÓN, AÚN PARA MEJORAR MUCHO). 
 
+**INTRODUCCIÓN**
+
 Tiempos en el que Asgard está fuera de peligro y reina sobre el resto de mundos,
 todo esto estaba apunto de cambiar.
 
@@ -496,11 +498,27 @@ ___
 
 # 10. Logros / _Achievments_
 
++ (En desarrollo)
+
+___
+
 # 11. Secretos, cheats / _Secrets, cheats_
+
++ (En desarrollo)
+
+___
 
 # 12. Música y sonidos / _Music and sounds_ 
 
++ (En desarrollo)
+
+___
+
 # 13. Referencias / _References_ 
+
++ (En desarrollo)
+
+___
 
 
 
