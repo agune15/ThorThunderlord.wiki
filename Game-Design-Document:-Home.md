@@ -15,4 +15,4 @@ Bienvenidos a un juego 3D sobre la mitología nórdica, estilo "Hack and Slash" 
 
 _Welcome to a 3D game about nordic mithology, with a Hack and Slash style and a "handpainted" art that focus on details._ 
 
-[Ir al game design document (GDD) / _Go to the game design document (GDD)_](https://github.com/JonCervellera/Crosby/wiki/Game-Design-Document)
+[Ir al Índex / _Go to the Index_](https://github.com/JonCervellera/Crosby/wiki/0.-%C3%8Dndex-(Index))
