@@ -18,6 +18,15 @@
 
 + [9. Guión. (Story script.)](https://github.com/JonCervellera/Crosby/wiki/9.-Gui%C3%B3n.-(Story-script.))
 
++ [10. Logros. (Achievments.)](https://github.com/JonCervellera/Crosby/wiki/10.-Logros.-(Achievments.))
+
++ [11. Secretos, cheats. (Secrets and cheats.)](https://github.com/JonCervellera/Crosby/wiki/11.-Secretos,-cheats.-(Secrets-and-cheats.))
+
++ [12. Música y sonidos. (Sounds and music.)](https://github.com/JonCervellera/Crosby/wiki/12.-M%C3%BAsica-y-sonidos.-(Sounds-and-music.))
+
++ [13. Referencias. (References.)](https://github.com/JonCervellera/Crosby/wiki/13.-Referencias.-(References.))
+
+
 
 
 
