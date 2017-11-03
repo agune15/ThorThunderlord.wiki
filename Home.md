@@ -13,6 +13,6 @@ _Immerse yourself into Thor's skin! His valuable hammer and beloved armor have b
 
 Bienvenidos a un juego 3D sobre la mitología nórdica, estilo "Hack and Slash" y un arte "handpainted" que se fija mucho con el detalle. 
 
-_Welcome to a 3D game about nordic mithology, with a Hack and Slash style and a "handpainted" art that focus on details._ 
+_Welcome to a 3D game about nordic mythology, with a Hack and Slash style and a "handpainted" art that focus on details._ 
 
 [Ir al Índex / _Go to the Index_](https://github.com/JonCervellera/Crosby/wiki/0.-%C3%8Dndex-(Index))
