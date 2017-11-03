@@ -1,4 +1,4 @@
-![](https://github.com/JonCervellera/Crosby/blob/master/WikiResources/Plantilla_presentacion_titulo.png)
+![](https://github.com/JonCervellera/Crosby/blob/bec290be572baeec4d80b3e5c19ff278afa114ed/WikiResources/Plantilla_presentacion_titulo.png)
 
 
 # **THOR THUNDERLORD AND THE FROZEN THIEFS** 
