@@ -1,4 +1,4 @@
-![](https://github.com/JonCervellera/Crosby/blob/master/WikiResources/title.png)
+![](https://github.com/JonCervellera/Crosby/blob/master/WikiResources/Titulo_final_3.png)
 
 
 # **THOR THUNDERLORD AND THE FROZEN THIEFS** 
